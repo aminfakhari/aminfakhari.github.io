@@ -19,7 +19,7 @@ Robotics, Feedback Control Systems, Dynamical Systems, Machine Learning, Robotic
 
 <hr>
 
-<h3>Awards:</h3>
+<h3>Recent Awards:</h3>
 
 - <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Excellence in Teaching Award</a>, College of Engineering & Applied Sciences (CEAS), Stony Brook University, Academic Year 2025-26.
 - <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Teachers Rated Excellent Educators by Students (TREES) Award</a>, College of Engineering and Applied Sciences (CEAS), Stony Brook University, Academic Year 2025-26.
