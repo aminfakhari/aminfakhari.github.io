@@ -3,15 +3,17 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-
+<sup>\*</sup> Student I supervised
 
 ## Conference Publications
 
-**C10**. Y. Li, A. Fakhari, H. Sadeghian, "Planning and Control for Cable-Towing-Based Object Manipulation," 2027 *IEEE International Conference on Robotics & Automation (ICRA)*, 2027 (Under Review).
+**C11**. Y. Li, A. Fakhari, H. Sadeghian, "Planning and Control for Cable-Towing-Based Object Manipulation," 2027 *IEEE International Conference on Robotics & Automation (ICRA)*, 2027 (Under Review).
 
-**C9**. M. Boroji, V. Danesh, I. Kao, A. Fakhari, "[Motion Planning for Object Manipulation by Edge-Rolling](https://ieeexplore.ieee.org/document/10802581)," 2024 *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2024.
+**C10**. M. Boroji<sup>\*</sup>, V. Danesh<sup>\*</sup>, N.Chakraborty, I. Kao, A. Fakhari, "Path-Constrained Admittance Controlfor Human-Robot Interaction via Screw Theory," 2026 *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2026 (Late Breaking Results).
 
-**C8**. J. Best and A. Fakhari, "[Development of a Novel Impedance-Controlled Quasi-Direct-Drive Robotic Hand](https://arxiv.org/abs/2405.18730)," *arXiv*, 2024.
+**C9**. M. Boroji<sup>\*</sup>, V. Danesh<sup>\*</sup>, I. Kao, A. Fakhari, "[Motion Planning for Object Manipulation by Edge-Rolling](https://ieeexplore.ieee.org/document/10802581)," 2024 *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2024.
+
+**C8**. J. Best<sup>\*</sup> and A. Fakhari, "[Development of a Novel Impedance-Controlled Quasi-Direct-Drive Robotic Hand](https://arxiv.org/abs/2405.18730)," *arXiv*, 2024.
 <!---
 **C8**. J. Best and A. Fakhari, [Development of a Novel Impedance-Controlled Quasi-Direct-Drive Robotic Hand](https://arxiv.org/abs/2405.18730), *The 21st International Conference on Ubiquitous Robots (UR)*, 2024, (Under Review).
 --->

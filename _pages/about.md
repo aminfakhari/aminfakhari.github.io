@@ -15,14 +15,14 @@ I am an <a href="https://me.stonybrook.edu/people/faculty/Fakhari_Amin.php" targ
 <hr>
 
 <h3>Research Interests:</h3>
-Robotics, Feedback Control Systems, Dynamical Systems, Machine Learning, Robotic Dexterous Manipulation and Grasping, Human-Robot Interaction, Motion Planning, Impedance and Force Control, Trajectory Optimization, Optimal Control, Mechatronics, Industrial Automation.
+Robotics, Feedback Control Systems, Dynamical Systems, Machine Learning, Robotic Dexterous Manipulation and Grasping, Human-Robot Interaction, Motion Planning, Impedance and Force Control, Learning-Enabled Object Manipulation, Trajectory Optimization, Optimal Control, Mechatronics, Industrial Automation.
 
 <hr>
 
 <h3>Recent Awards:</h3>
 
-- <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Excellence in Teaching Award</a>, College of Engineering & Applied Sciences (CEAS), Stony Brook University, Academic Year 2025-26.
-- <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Teachers Rated Excellent Educators by Students (TREES) Award</a>, College of Engineering and Applied Sciences (CEAS), Stony Brook University, Academic Year 2025-26.
+- <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Excellence in Teaching Award</a>, College of Engineering & Applied Sciences (CEAS), Stony Brook University, Academic Year 2025.
+- <a href="https://www.stonybrook.edu/ceas/faculty/faculty-awards.html" target="_blank">Teachers Rated Excellent Educators by Students (TREES) Award</a>, College of Engineering and Applied Sciences (CEAS), Stony Brook University, 2024 - 2025.
 
 <hr>
 
